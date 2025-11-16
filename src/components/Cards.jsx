@@ -1,7 +1,7 @@
 import React from 'react'
 import { FaHeart } from "react-icons/fa6";
 import { FaPlus } from "react-icons/fa6";
-import Button from '../Button/Button';
+import Button from './Button';
 const Cards = ({image, name, price}) => {
     return (
         <div className='bg-zinc-100 p-5 rounded-xl'>

@@ -1,11 +1,13 @@
+import { createBrowserRouter, RouterProvider } from 'react-router'
+import Layout from './components/Layout'
+import Home from './components/Home'
 
-import Dairy from './comnents/Dairy/Dairy'
-import Home from './comnents/Home/Home'
-import { createBrowserRouter, RouterProvider } from 'react-router-dom'
-import SeaFood from './comnents/SeaFood/SeaFood'
-import AllProducts from './comnents/AllProducts/AllProducts'
-import Layout from './comnents/Layout/Layout'
-import Fruits from './comnents/Fruits/Fruits'
+import AllProducts from './components/AllProducts'
+import Dairy from './components/Dairy'
+import Fruits from './components/Fruits'
+import SeaFood from './components/SeaFood'
+
+
 
 const App = () => {
 

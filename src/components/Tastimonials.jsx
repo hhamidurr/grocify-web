@@ -1,11 +1,12 @@
 import React from 'react'
 import { Swiper, SwiperSlide } from 'swiper/react';
 import { Navigation } from 'swiper/modules';
-import Heading from '../Heading/Heading'
+
 import { IoIosArrowBack, IoIosArrowForward } from 'react-icons/io'
 import 'swiper/css';
 import 'swiper/css/navigation';
 import { FaStar } from 'react-icons/fa';
+import Heading from './Heading';
 
 const Tastimonials = () => {
     return (

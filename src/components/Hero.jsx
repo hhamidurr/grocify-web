@@ -1,5 +1,6 @@
 import React from 'react'
-import Button from '../Button/Button'
+import Button from './Button'
+
 const Hero = () => {
   return (
     <section>
@@ -27,4 +28,4 @@ const Hero = () => {
   )
 }
 
-export default Hero
+export default Hero;

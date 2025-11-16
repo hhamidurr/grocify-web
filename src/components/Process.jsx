@@ -1,9 +1,10 @@
 import React from 'react'
-import Heading from '../Heading/Heading';
+
 import { TbCircleNumber1Filled, TbCircleNumber2Filled, TbCircleNumber3Filled, TbCircleNumber4Filled } from "react-icons/tb";
 import { PiFactory, PiPlantLight } from "react-icons/pi";
 import { SlBadge } from 'react-icons/sl';
 import { BsTruck } from 'react-icons/bs';
+import Heading from './Heading';
 
 const Process = () => {
 

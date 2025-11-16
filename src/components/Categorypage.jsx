@@ -1,7 +1,7 @@
 import React from 'react'
-import Banner from '../Banner/Banner'
-import ProductList from '../ProductList/ProductList'
-import Cards from '../Cards/Cards'
+import Banner from './Banner'
+import ProductList from './ProductList'
+import Cards from './Cards'
 
 const Categorypage = ({title, bgImage, categories=[]}) => {
 
